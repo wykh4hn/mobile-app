@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Log screen: greeting, latest heart-rate card, filter chips and the list of readings. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.LogFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_padding"
+        android:paddingTop="@dimen/screen_padding"
+        android:paddingBottom="@dimen/space_l">
+
+        <TextView
+            android:id="@+id/txtGreeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.HealthCare.Headline"
+            tools:text="Good morning!" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xs"
+            android:text="@string/log_subtitle"
+            android:textAppearance="@style/TextAppearance.HealthCare.Body" />
+    </LinearLayout>
+
+    <!-- Pink card: newest heart rate and a shortcut to measure it. -->
+    <FrameLayout
+        android:id="@+id/heroCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/screen_padding"
+        android:background="@drawable/bg_hero"
+        android:padding="@dimen/space_l">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_gravity="top|end"
+            android:background="@drawable/bg_circle"
+            android:backgroundTint="@color/hero_bubble"
+            android:importantForAccessibility="no"
+            android:padding="16dp"
+            android:src="@drawable/ic_heart"
+            app:tint="@color/white" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/hero_label"
+                android:textAppearance="@style/TextAppearance.HealthCare.Caption"
+                android:textColor="@color/hero_text" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="bottom"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/txtHeroValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.HealthCare.BigNumber"
+                    android:textColor="@color/hero_text"
+                    android:textSize="40sp"
+                    tools:text="72" />
+
+                <TextView
+                    android:id="@+id/txtHeroUnit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:paddingBottom="6dp"
+                    android:text="@string/unit_bpm"
+                    android:textAppearance="@style/TextAppearance.HealthCare.Title"
+                    android:textColor="@color/hero_text" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/txtHeroMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="72dp"
+                android:textAppearance="@style/TextAppearance.HealthCare.Body"
+                android:textColor="@color/hero_text"
+                android:textStyle="bold"
+                tools:text="Looking good! Within your usual range." />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMeasureNow"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_m"
+                android:minHeight="@dimen/touch_min"
+                android:text="@string/btn_measure_now"
+                android:textColor="@color/pink_strong"
+                app:backgroundTint="@color/white"
+                app:icon="@drawable/ic_arrow"
+                app:iconGravity="end"
+                app:iconTint="@color/pink_strong" />
+        </LinearLayout>
+    </FrameLayout>
+
+    <!-- Filter chips: All, Heart, Steps, Weight, Sleep. -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_m"
+        android:clipToPadding="false"
+        android:paddingHorizontal="@dimen/screen_padding"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/chipAll"
+                style="@style/Widget.HealthCare.FilterChip"
+                android:text="@string/filter_all" />
+
+            <TextView
+                android:id="@+id/chipHeart"
+                style="@style/Widget.HealthCare.FilterChip"
+                android:text="@string/metric_heart_short" />
+
+            <TextView
+                android:id="@+id/chipSteps"
+                style="@style/Widget.HealthCare.FilterChip"
+                android:text="@string/metric_steps" />
+
+            <TextView
+                android:id="@+id/chipWeight"
+                style="@style/Widget.HealthCare.FilterChip"
+                android:text="@string/metric_weight" />
+
+            <TextView
+                android:id="@+id/chipSleep"
+                style="@style/Widget.HealthCare.FilterChip"
+                android:text="@string/metric_sleep" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- The list, with an empty-state message in the same place. -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/space_m"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerReadings"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="@dimen/space_l"
+            tools:listitem="@layout/item_reading" />
+
+        <LinearLayout
+            android:id="@+id/emptyState"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:paddingHorizontal="32dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:background="@drawable/bg_circle"
+                android:backgroundTint="@color/heart_bg"
+                android:importantForAccessibility="no"
+                android:padding="26dp"
+                android:src="@drawable/ic_heart"
+                app:tint="@color/heart_fg" />
+
+            <TextView
+                android:id="@+id/txtEmptyTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:gravity="center"
+                android:text="@string/empty_log_title"
+                android:textAppearance="@style/TextAppearance.HealthCare.Headline" />
+
+            <TextView
+                android:id="@+id/txtEmptyBody"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_xs"
+                android:gravity="center"
+                android:text="@string/empty_log_body"
+                android:textAppearance="@style/TextAppearance.HealthCare.Body" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnEmptyAdd"
+                android:layout_width="240dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_l"
+                android:text="@string/btn_add_reading" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

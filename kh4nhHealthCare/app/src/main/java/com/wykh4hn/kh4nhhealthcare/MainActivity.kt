@@ -6,6 +6,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.lifecycle.ViewModelProvider
+import com.wykh4hn.kh4nhhealthcare.ui.HealthViewModel
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -21,10 +23,11 @@ class MainActivity : AppCompatActivity() {
             insets
 
         }
-        // Temporary check for Step 3: open the database on a background thread and count the rows.
-        CoroutineScope(Dispatchers.IO).launch {
-            val total = HealthDatabase.getInstance(applicationContext).readingDao().count()
-            Log.d("Checking", "Readings in database: $total")
+        // Temporary check for Step 6: Room → Repository → ViewModel → LiveData → screen.
+        val viewModel = ViewModelProvider(this).get(HealthViewModel::class.java)
+        viewModel.readings.observe(this) { list ->
+            Log.d("Checking", "ViewModel sees " + list.size + " readings")
         }
+
     }
 }

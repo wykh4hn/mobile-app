@@ -1,19 +1,22 @@
-package com.example.kh4nhhealthcare
+package com.wykh4hn.kh4nhhealthcare
 
-import com.example.kh4nhhealthcare.data.Reading
-import com.example.kh4nhhealthcare.logic.Comparison
-import com.example.kh4nhhealthcare.logic.Greeting
-import com.example.kh4nhhealthcare.logic.HealthRules
-import com.example.kh4nhhealthcare.logic.Status
-import com.example.kh4nhhealthcare.logic.ValueError
+
 import com.wykh4hn.kh4nhhealthcare.data.MetricType
 import com.wykh4hn.kh4nhhealthcare.data.Reading
+import com.wykh4hn.kh4nhhealthcare.data.SampleData
 import com.wykh4hn.kh4nhhealthcare.data.Source
+import com.wykh4hn.kh4nhhealthcare.logic.Comparison
+import com.wykh4hn.kh4nhhealthcare.logic.Greeting
+import com.wykh4hn.kh4nhhealthcare.logic.HealthRules
+import com.wykh4hn.kh4nhhealthcare.logic.Status
+import com.wykh4hn.kh4nhhealthcare.logic.ValueError
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
+
+
 
 
 /** Unit tests for HealthRules. They run on the computer in a few seconds (no emulator needed). */

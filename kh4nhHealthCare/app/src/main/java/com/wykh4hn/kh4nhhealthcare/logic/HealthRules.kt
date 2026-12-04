@@ -1,4 +1,4 @@
-package com.example.kh4nhhealthcare.logic
+package com.wykh4hn.kh4nhhealthcare.logic
 
 import com.wykh4hn.kh4nhhealthcare.data.MetricType
 import com.wykh4hn.kh4nhhealthcare.data.Reading

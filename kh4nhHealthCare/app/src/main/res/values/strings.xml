@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+
 <!-- Every word shown on screen lives here, not in the layouts or the Kotlin code. -->
 <resources>
     <string name="app_name">kh4nhHealthCare</string>
@@ -101,4 +102,5 @@
     <string name="study_mode">Study mode</string>
     <string name="study_a">A: manual</string>
     <string name="study_b">B: device</string>
+    <string name="label_note_short">Note</string>
 </resources>

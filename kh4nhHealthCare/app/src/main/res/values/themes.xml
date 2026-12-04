@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    App theme: Material 3 with a light and a dark version (DayNight).
+    The colours come from values/colors.xml (light) and values-night/colors.xml (dark).
+-->
+<resources>
+    <style name="Theme.HealthCare" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pink_strong</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/pink_text</item>
+        <item name="colorError">@color/error</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/card_border</item>
+        <item name="android:colorBackground">@color/bg_bottom</item>
+        <item name="android:windowBackground">@drawable/bg_screen</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+
+        <!-- Every Button, card and text field uses the app's own styles (values/styles.xml). -->
+        <item name="materialButtonStyle">@style/Widget.HealthCare.Button</item>
+        <item name="materialCardViewStyle">@style/Widget.HealthCare.Card</item>
+        <item name="textInputStyle">@style/Widget.HealthCare.TextInput</item>
+    </style>
+</resources>

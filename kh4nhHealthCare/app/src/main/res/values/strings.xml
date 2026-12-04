@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Every word shown on screen lives here, not in the layouts or the Kotlin code. -->
+<resources>
+    <string name="app_name">kh4nhHealthCare</string>
+
+    <!-- Navigation -->
+    <string name="nav_log">Log</string>
+    <string name="nav_today">Today</string>
+    <string name="cd_add_reading">Add reading</string>
+    <string name="cd_back">Back</string>
+
+    <!-- Log screen -->
+    <string name="greeting_morning">Good morning!</string>
+    <string name="greeting_afternoon">Good afternoon!</string>
+    <string name="greeting_evening">Good evening!</string>
+    <string name="log_subtitle">Keep your vitals in check today</string>
+    <string name="hero_label">Latest heart rate</string>
+    <string name="hero_none">No heart rate logged yet</string>
+    <string name="hero_message_normal">Looking good! Within your usual range.</string>
+    <string name="hero_message_check">Worth a second look. Measure again later.</string>
+    <string name="btn_measure_now">Measure now</string>
+    <string name="filter_all">All</string>
+    <string name="empty_log_title">No readings yet</string>
+    <string name="empty_log_body">Log your first reading, or measure it from your device.</string>
+    <string name="empty_filter">No readings of this type yet.</string>
+    <string name="btn_add_reading">Add reading</string>
+    <string name="row_source_time">%1$s · %2$s</string>
+
+    <!-- Metrics, units, sources and status -->
+    <string name="metric_heart">Heart rate</string>
+    <string name="metric_heart_short">Heart</string>
+    <string name="metric_steps">Steps</string>
+    <string name="metric_weight">Weight</string>
+    <string name="metric_sleep">Sleep</string>
+    <string name="unit_bpm">bpm</string>
+    <string name="unit_steps">steps</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_hours">h</string>
+    <string name="source_manual">Manual</string>
+    <string name="source_phone">Phone sensor</string>
+    <string name="source_wearable">Wearable (sim)</string>
+    <string name="status_normal">Normal</string>
+    <string name="status_high">High</string>
+    <string name="status_low">Low</string>
+
+    <!-- Add / edit form -->
+    <string name="form_title_new">New reading</string>
+    <string name="form_title_edit">Edit reading</string>
+    <string name="label_type">Type</string>
+    <string name="btn_measure_device">Measure from device</string>
+    <string name="measuring">Measuring…</string>
+    <string name="measured_just_now">Measured just now · %1$s</string>
+    <string name="label_value">Value</string>
+    <string name="label_datetime">Date and time</string>
+    <string name="label_note">Note (optional)</string>
+    <string name="helper_value">Type the number, or measure it</string>
+    <string name="helper_autofilled">Auto-filled. You can still edit it.</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="error_pick_type">Pick what you are logging</string>
+    <string name="error_value_required">Enter a value</string>
+    <string name="error_value_number">Enter a number, like 72 or 52.4</string>
+    <string name="error_value_range">Enter a value between %1$s and %2$s %3$s</string>
+    <string name="error_note_long">Keep the note to 140 characters</string>
+    <string name="toast_saved">Reading saved</string>
+    <string name="toast_updated">Reading updated</string>
+    <string name="toast_deleted">Reading deleted</string>
+
+    <!-- Detail screen -->
+    <string name="detail_title">Reading</string>
+    <string name="label_source">Source</string>
+    <string name="no_note">No note</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="compare_normal">Within your usual range</string>
+    <string name="compare_first">First reading of this type</string>
+    <string name="compare_above">%1$s above your 7-day average (%2$s)</string>
+    <string name="compare_below">%1$s below your 7-day average (%2$s)</string>
+    <string name="dialog_delete_title">Delete this reading?</string>
+    <string name="dialog_delete_body">This can\'t be undone.</string>
+
+    <!-- Today screen -->
+    <string name="today_title">Today</string>
+    <string name="today_subtitle">Your device and your 7-day summary</string>
+    <string name="live_hr">Live heart rate</string>
+    <string name="wearable_sim">Wearable (simulated)</string>
+    <string name="connected">Connected</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="no_device_title">No device connected</string>
+    <string name="no_device_body">Connect the simulated wearable to see live heart rate.</string>
+    <string name="btn_connect">Connect device</string>
+    <string name="steps_today">Steps today</string>
+    <string name="steps_goal">Phone sensor · goal %1$s</string>
+    <string name="steps_no_sensor">No step sensor on this device</string>
+    <string name="stat_avg_hr">Avg. heart rate, 7 days</string>
+    <string name="stat_max_hr">Highest, 7 days</string>
+    <string name="stat_min_hr">Lowest, 7 days</string>
+    <string name="stat_steps_week">Steps, 7 days</string>
+    <string name="no_value">—</string>
+    <string name="disclaimer">For tracking only. Not medical advice.</string>
+    <string name="study_mode">Study mode</string>
+    <string name="study_a">A: manual</string>
+    <string name="study_b">B: device</string>
+</resources>

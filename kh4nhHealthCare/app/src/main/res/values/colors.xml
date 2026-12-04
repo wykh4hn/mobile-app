@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Light-mode colours. The same names exist in values-night/colors.xml, so every screen switches automatically. -->
+<resources>
+
+    <!-- Base -->
+    <color name="white">#FFFFFF</color>
+    <color name="pink_strong">#D81B60</color>
+    <color name="pink_text">#C2185B</color>
+
+    <!-- Screen and cards -->
+    <color name="bg_top">#FFE3EA</color>
+    <color name="bg_mid">#FFF2F5</color>
+    <color name="bg_bottom">#FFF9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_border">#FBDDE6</color>
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="text_primary">#3B1A2B</color>
+    <color name="text_secondary">#7D5666</color>
+    <color name="error">#B3261E</color>
+
+    <!-- Hero card -->
+    <color name="hero_start">#FF9AA9</color>
+    <color name="hero_end">#FFB5B5</color>
+    <color name="hero_text">#3B1A2B</color>
+    <color name="hero_bubble">#73FFFFFF</color>
+
+    <!-- Metric icon tiles (background + icon) -->
+    <color name="heart_bg">#FFD6E2</color>
+    <color name="heart_fg">#C2185B</color>
+    <color name="steps_bg">#BDEFD3</color>
+    <color name="steps_fg">#0B6B52</color>
+    <color name="weight_bg">#CFE8FF</color>
+    <color name="weight_fg">#0B5F96</color>
+    <color name="sleep_bg">#E3DAFF</color>
+    <color name="sleep_fg">#5B3FC4</color>
+
+    <!-- Status chips: Normal (mint), Low (cream), High (coral) -->
+    <color name="status_normal_bg">#BDEFD3</color>
+    <color name="status_normal_fg">#0B5C45</color>
+    <color name="status_low_bg">#FFE9A6</color>
+    <color name="status_low_fg">#6E4300</color>
+    <color name="status_high_bg">#FFC9B5</color>
+    <color name="status_high_fg">#A8300F</color>
+    <color name="compare_normal">#E3F7EC</color>
+    <color name="compare_low">#FFF3CF</color>
+    <color name="compare_high">#FFE3D8</color>
+
+    <!-- 7-day tiles and step ring (palette: coral pink, peach, cream, mint) -->
+    <color name="soft_pink">#FFD6E2</color>
+    <color name="soft_peach">#FFD9C7</color>
+    <color name="soft_cream">#EEF7D2</color>
+    <color name="soft_mint">#BDEFD3</color>
+    <color name="ring_track">#BDEFD3</color>
+    <color name="ring_progress">#0B8F6C</color>
+</resources>
